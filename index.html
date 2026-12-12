@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algorithmics \ PTC</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind-config.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Space+Grotesk:wght@500;700;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="https://proxy-assets.etherthink.xyz/algorithmics/algorithmics-dark.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="antialiased selection:bg-brand-primary selection:text-white">
+    <audio id="bgm"
+        src="https://proxy-assets.etherthink.xyz/algorithmics/Justice%20-%20Flower%20In%20A%20Hurricane%20(ft%20Tame%20Impala,%20SZA,%20King%20Gizzard%20the%20Lizard%20Wizard)%20from%20GTAVI.mp3"
+        loop></audio>
+    <nav class="fixed w-full top-0 z-50 transition-all duration-300 nav-blur" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 py-3 md:py-4 flex justify-between items-center">
+            <a href="/" class="flex items-center transition-transform hover:scale-105">
+                <img src="https://proxy-assets.etherthink.xyz/algorithmics/algorithmics-dark.png" alt="Algorithmics Logo"
+                    class="h-7 md:h-9 object-contain">
+                <span class="ml-3 font-heading font-bold tracking-wide text-white">ALGORITHMICS</span>
+            </a>
+            <div class="nav-actions ml-auto">
+                <!-- <a class="nav-link" href="https://git.algorithmics.web.id/" target="_blank"
+                    rel="noopener noreferrer">Git</a>
+                <a class="nav-link" href="https://storage.algorithmics.web.id/" target="_blank"
+                    rel="noopener noreferrer">S3</a>
+                <a class="nav-link" href="https://dash.algorithmics.web.id/" target="_blank"
+                    rel="noopener noreferrer">Methics</a> -->
+                <a href="https://ilkomith.cloud" class="flex items-center transition-transform hover:scale-105">
+                    <img src="https://proxy-assets.etherthink.xyz/etherthink/logo.png" alt="Etherthink Logo"
+                        class="h-6 md:h-10 object-contain">
+                </a>
+            </div>
+        </div>
+    </nav>
+    <section id="hero-parallax">
+        <div class="layer layer-bg parallax" data-speed="0.5"></div>
+        <div class="bg-overlay"></div>
+        <div class="layer-text parallax px-4" data-speed="0.4">
+            <p class="hero-eyebrow">PROJECT TEKNOLOGI CERDAS · ITH</p>
+            <h1 class="hero-title font-heading font-bold">Algorithmics</h1>
+            <p class="hero-description">Absensi cerdas, lebih aman, dan praktis.</p>
+            <a class="hero-link" href="https://dash.algorithmics.web.id/" target="_blank" rel="noopener noreferrer">
+                Dashboard
+            </a>
+        </div>
+        <div class="people-container">
+            <div class="person person-1 parallax" data-speed="0.20">
+                <img src="https://proxy-assets.etherthink.xyz/algorithmics/team/fikri.webp" alt="Team Member 1">
+            </div>
+            <div class="person person-2 parallax" data-speed="0.20">
+                <img src="https://proxy-assets.etherthink.xyz/algorithmics/team/farhan.webp" alt="Team Member 2">
+            </div>
+            <div class="person person-3 parallax" data-speed="0.20">
+                <img src="https://proxy-assets.etherthink.xyz/algorithmics/team/echa.webp" alt="Team Member 3">
+            </div>
+            <div class="person person-4 parallax" data-speed="0.20">
+                <img src="https://proxy-assets.etherthink.xyz/algorithmics/team/surya.webp" alt="Team Member 4">
+            </div>
+        </div>
+    </section>
+    <section id="about" class="relative z-30 bg-brand-900 py-12 md:py-24">
+        <div class="max-w-6xl mx-auto px-4">
+            <p class="section-eyebrow text-center">TENTANG PROYEK</p>
+            <h2 class="section-title text-center text-brand-100 text-2xl md:text-4xl font-bold pt-2 pb-4">
+                Informasi Kelompok PTC Algorithmics
+            </h2>
+            <p class="text-brand-200 text-center max-w-3xl mx-auto text-sm md:text-lg mb-10 md:mb-14 leading-relaxed">
+                Kelompok Proyek Teknologi Cerdas bernama Algorithmics ini adalah kelompok yang
+                berfokus dalam membuat sistem absensi berbasis face recognition, dengan fokus
+                utama untuk mencegah titip absen pada mahasiswa yang menjalani perkuliahan.
+            </p>
+            <div class="advisor-section">
+                <h3 class="subsection-title text-center">Dosen pembimbing</h3>
+                <article class="advisor-card bg-brand-800 border border-brand-200/10 p-4 md:p-6 flex items-center gap-4 md:gap-6 transition duration-300 hover:-translate-y-2 hover:border-brand-primary/60 hover:shadow-xl hover:shadow-brand-primary/10">
+                    <img src="https://proxy-assets.etherthink.xyz/algorithmics/mardiah.png" class="advisor-photo"
+                        alt="Foto dosen pembimbing" loading="lazy">
+                    <div>
+                        <p class="section-eyebrow">PENDAMPING PROYEK</p>
+                        <h4>Mardiah Rafrin, S.T., M.Sc</h4>
+                    </div>
+                </article>
+            </div>
+            <h3 class="subsection-title">Anggota kelompok</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6 pb-10 md:pb-14">
+                <article
+                    class="member-card bg-brand-800 border border-brand-200/10 p-4 md:p-6 text-center transition duration-300 hover:-translate-y-2 hover:border-brand-primary/60 hover:shadow-xl hover:shadow-brand-primary/10">
+                    <div
+                        class="w-16 h-16 md:w-32 md:h-32 mx-auto mb-2 md:mb-5 overflow-hidden bg-brand-700 ring-2 ring-brand-primary/40">
+                        <img src="https://proxy-assets.etherthink.xyz/algorithmics/team/echa.webp"
+                            alt="Foto Nama Anggota 1" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-heading text-sm leading-tight md:text-xl font-bold text-brand-100 mb-1">Misbah
+                        Ramadani</h3>
+                    <p
+                        class="text-brand-primary text-[10px] leading-tight md:text-sm font-semibold uppercase md:tracking-wide">
+                        Internet of Things</p>
+                </article>
+                <article
+                    class="member-card bg-brand-800 border border-brand-200/10 p-4 md:p-6 text-center transition duration-300 hover:-translate-y-2 hover:border-brand-primary/60 hover:shadow-xl hover:shadow-brand-primary/10">
+                    <div
+                        class="w-16 h-16 md:w-32 md:h-32 mx-auto mb-2 md:mb-5 overflow-hidden bg-brand-700 ring-2 ring-brand-primary/40">
+                        <img src="https://proxy-assets.etherthink.xyz/algorithmics/team/surya.webp"
+                            alt="Foto Nama Anggota 2" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-heading text-sm leading-tight md:text-xl font-bold text-brand-100 mb-1">M. Surya
+                        Saputra</h3>
+                    <p
+                        class="text-brand-primary text-[10px] leading-tight md:text-sm font-semibold uppercase md:tracking-wide">
+                        Sistem Cerdas</p>
+                </article>
+                <article
+                    class="member-card bg-brand-800 border border-brand-200/10 p-4 md:p-6 text-center transition duration-300 hover:-translate-y-2 hover:border-brand-primary/60 hover:shadow-xl hover:shadow-brand-primary/10">
+                    <div
+                        class="w-16 h-16 md:w-32 md:h-32 mx-auto mb-2 md:mb-5 overflow-hidden bg-brand-700 ring-2 ring-brand-primary/40">
+                        <img src="https://proxy-assets.etherthink.xyz/algorithmics/team/farhan.webp"
+                            alt="Foto Nama Anggota 3" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-heading text-sm leading-tight md:text-xl font-bold text-brand-100 mb-1">Muhammad
+                        Farhan</h3>
+                    <p
+                        class="text-brand-primary text-[10px] leading-tight md:text-sm font-semibold uppercase md:tracking-wide">
+                        Software Enginner</p>
+                </article>
+                <article
+                    class="member-card bg-brand-800 border border-brand-200/10 p-4 md:p-6 text-center transition duration-300 hover:-translate-y-2 hover:border-brand-primary/60 hover:shadow-xl hover:shadow-brand-primary/10">
+                    <div
+                        class="w-16 h-16 md:w-32 md:h-32 mx-auto mb-2 md:mb-5 overflow-hidden bg-brand-700 ring-2 ring-brand-primary/40">
+                        <img src="https://proxy-assets.etherthink.xyz/algorithmics/team/fikri.webp"
+                            alt="Foto Nama Anggota 4" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-heading text-sm leading-tight md:text-xl font-bold text-brand-100 mb-1">Fikri Sujud
+                    </h3>
+                    <p
+                        class="text-brand-primary text-[10px] leading-tight md:text-sm font-semibold uppercase md:tracking-wide">
+                        Middleware ITH</p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+    <section id="dokumentasi" class="relative z-30 bg-brand-900 py-12 md:py-20">
+        <div class="max-w-6xl mx-auto px-4">
+            <p class="section-eyebrow text-center">MOMEN KAMI</p>
+            <h2 class="section-title text-center text-brand-100 text-2xl md:text-4xl font-bold pb-6 md:pb-10">
+                Dokumentasi Proyek Teknologi Cerdas
+            </h2>
+            <div class="relative w-full aspect-video bg-brand-700 overflow-hidden">
+                <div
+                    class="absolute inset-0 flex items-center justify-center text-brand-200/50 text-xs md:text-lg font-heading uppercase tracking-widest">
+                    Gambar Dokumentasi 16:9
+                </div>
+                <img src="https://proxy-assets.etherthink.xyz/algorithmics/float-one.jpeg"
+                    alt="Dokumentasi Proyek Teknologi Cerdas" loading="lazy"
+                    class="absolute inset-0 w-full h-full object-cover" onerror="this.remove()">
+            </div>
+            <div class="relative w-full aspect-video bg-brand-700 overflow-hidden mt-6 md:mt-10">
+                <div
+                    class="absolute inset-0 flex items-center justify-center text-brand-200/50 text-xs md:text-lg font-heading uppercase tracking-widest">
+                    Gambar Dokumentasi 16:9
+                </div>
+                <img src="https://proxy-assets.etherthink.xyz/algorithmics/float-two.jpeg"
+                    alt="Dokumentasi Proyek Teknologi Cerdas" loading="lazy"
+                    class="absolute inset-0 w-full h-full object-cover" onerror="this.remove()">
+            </div>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="max-w-6xl mx-auto px-4">
+            <p class="footer-eyebrow">SUPPORTED BY</p>
+            <div class="platform-logos" aria-label="Supported by">
+                <a class="platform-logo" href="https://www.anthropic.com/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Anthropic">
+                    <img src="https://cdn.simpleicons.org/anthropic/000000" alt="Anthropic" loading="lazy">
+                </a>
+                <a class="platform-logo" href="https://www.rockstargames.com/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Rockstar Games">
+                    <img src="https://cdn.simpleicons.org/rockstargames/FCAF17" alt="Rockstar Games" loading="lazy">
+                </a>
+                <a class="platform-logo" href="https://www.rockstargames.com/VI" target="_blank"
+                    rel="noopener noreferrer" aria-label="Grand Theft Auto VI">
+                    <img class="brand-wide"
+                        src="https://www.rockstargames.com/VI/_next/static/media/poster_logo.0m-7c805zusl7.png"
+                        alt="Grand Theft Auto VI" loading="lazy">
+                </a>
+                <a class="platform-logo" href="https://ilkomith.cloud" target="_blank" rel="noopener noreferrer"
+                    aria-label="Etherthink">
+                    <img class="brand-wide" src="https://proxy-assets.etherthink.xyz/etherthink/logo.png"
+                        alt="Etherthink" loading="lazy">
+                </a>
+                <a class="platform-logo" href="https://www.microsoft.com/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Microsoft">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft"
+                        loading="lazy">
+                </a>
+                <a class="platform-logo" href="https://github.com/" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub">
+                    <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" loading="lazy">
+                </a>
+                <a class="platform-logo" href="https://www.google.com/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Google">
+                    <img class="brand-wide"
+                        src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google"
+                        loading="lazy">
+                </a>
+                <a class="platform-logo" href="https://www.python.org/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Python">
+                    <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" loading="lazy">
+                </a>
+                <a class="platform-logo" href="https://go.dev/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Go">
+                    <img src="https://cdn.simpleicons.org/go/00ADD8" alt="Go" loading="lazy">
+                </a>
+                <a class="platform-logo" href="https://www.rust-lang.org/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Rust">
+                    <img src="https://cdn.simpleicons.org/rust/000000" alt="Rust" loading="lazy">
+                </a>
+                <a class="platform-logo" href="https://www.etherthink.xyz/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Etherthink">
+                    <img src="https://www.etherthink.xyz/favicon.ico?favicon.0s5j_ivqvih1a.ico" alt="Etherthink" loading="lazy">
+                </a>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Algorithmics</span>
+                <span>Project Teknologi Cerdas · ITH</span>
+            </div>
+        </div>
+    </footer>
+    <script src="js/parallax.js"></script>
+    <script src="js/bgm.js"></script>
+</body>
+
+</html>
