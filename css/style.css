@@ -157,6 +157,16 @@ body {
     background: rgba(255, 255, 255, 0.12);
 }
 
+.hero-link-download {
+    border-color: #9f3030;
+    background: #9f3030;
+}
+
+.hero-link-download:hover {
+    border-color: #7f2525;
+    background: #7f2525;
+}
+
 .people-container {
     position: absolute;
     bottom: -5%;
